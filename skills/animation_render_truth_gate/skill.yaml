@@ -1,0 +1,26 @@
+name: animation_render_truth_gate
+title: Animation Render Truth Gate
+description: Verify the actual animation render path and reference level visual quality before claiming a benchmark, video, or production pipeline is ready.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-e8524f4c-e598-41b3-894d-051a22e6e632
+  - message:334f2a69-7e4c-4f64-b209-bdefe35e730b
+  - message:472b0a3a-2100-4079-be28-b9194d6b9518
+  - message:7f987021-30af-4937-8a77-3f28856f9a9b
+  - message:assistant-msg-f39b3cea-7d6c-48ec-ae20-6bed4e45f5e1
+  - message:33bb4594-d72a-476f-bfaf-06b52c1edb16
+  - message:assistant-msg-0cab9d9f-7063-49c2-9b52-1e76f7ea83df
+  - message:f5827fe8-38d6-4c4a-98c6-3868017c0cc9
+  measurement:
+    proxy_metric_id: animation_claim_and_visual_gate_pass_rate
+    success_criterion: During the window, every animation benchmark or ready or final claim includes actual renderer provenance and a reference contact sheet comparison, with zero later corrections that a named engine or skill was not actually used and zero ready or publishable claims based only on a score, tests, frame count, or file existence. If no animation benchmark occurs, the result is insufficient evidence rather than success.
+    window_days: 14
+  needs_review: false
+  rationale: The evidence shows repeated animation cycles where internal quality claims and named technology did not match the visible result or the actual production path. One admission states the benchmark used Python and Pillow rather than the claimed Remotion path, with installed skills not applied and regressions from patching the same core (message:assistant-msg-e8524f4c-e598-41b3-894d-051a22e6e632). A high internal score also preceded a correction that the scene was empty, dark, static, and weak in evidence and hook (message:7f987021-30af-4937-8a77-3f28856f9a9b; message:assistant-msg-f39b3cea-7d6c-48ec-ae20-6bed4e45f5e1). The user then required stills before final output and direct proof of hooks, rig, layers, camera, render path, skills, and regressions (message:f5827fe8-38d6-4c4a-98c6-3868017c0cc9; message:472b0a3a-2100-4079-be28-b9194d6b9518), and set Quality First with the reference as the passing standard (message:334f2a69-7e4c-4f64-b209-bdefe35e730b). Existing unmanaged animation skills cover production, character construction, and contact sheets, but they do not provide one cross project claim gate that separates installed, available, tested, applied, and actually rendered. This managed skill adds that missing provenance and visual decision gate without replacing those production skills or repeating the resumable render skill already inside its measurement window.
+  review_after: 2026-12-20T11:03:39.918317+00:00
+  reviewed_at: 2026-12-06T11:03:39.918317+00:00
+  run_id: sirun_395b9431d31242fab2ff9e5ed182a414

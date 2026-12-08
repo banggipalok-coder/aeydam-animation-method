@@ -1,0 +1,23 @@
+name: resumable_long_renders
+title: Resumable long renders
+description: Render long videos so an interruption loses at most one frame or shot instead of the whole job, and use it for any render expected to run over 30 minutes in Remotion, Blender, Three.js or a browser renderer.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-b619021f-aeef-e724-4448-2100afe5baf8
+  - assistant-msg-4733d971-337e-33c6-88b2-180c74dc8512
+  - assistant-msg-dd05b1c3-9e5b-312a-5834-0a36d243b047
+  - message:606affac-81ce-4451-8cd1-e4e23cacca60
+  - dff4b9c7-4037-4bc0-a06c-abd85212f635
+  measurement:
+    proxy_metric_id: long_render_frame_loss_rate
+    success_criterion: In the window, every render over 30 minutes either completes or resumes by skipping saved frames, with zero restarts from frame zero and no interruption losing more than 5 percent of frames already rendered.
+    window_days: 14
+  needs_review: false
+  rationale: 'Long renders were the strongest repeated failure in this window. A full Remotion render died near frame 179 of 1974 with output only written at the end and temporary storage wiped, so nothing was salvageable (assistant-msg-b619021f-aeef-e724-4448-2100afe5baf8), and the rerun died again near frame 175 of 1974 at about 39 seconds per frame (assistant-msg-4733d971-337e-33c6-88b2-180c74dc8512). Three heavy renders ran in parallel on a small machine and starved each other, and an early time estimate had to be corrected using the recent frame rate (assistant-msg-dd05b1c3-9e5b-312a-5834-0a36d243b047). The proven fix in the same window was per frame persistence in the workspace with resume skipping existing frames, which let one render finish despite three deaths and let another pause safely at 1586 of 1974 frames (message:606affac-81ce-4451-8cd1-e4e23cacca60). Existing skills cover pieces of this per engine, such as a resume flag in the stickman kit and per shot PNG output in the Blender skill, but the Remotion based skill still prescribes a single final video render and no skill states the cross engine rule. This new managed skill makes frame persistence, resume, single heavy job, recent rate estimates and proactive completion notice the default for every long render. Other signals were rejected: the single failed cron run dff4b9c7-4037-4bc0-a06c-abd85212f635 reported work not finished while the same job succeeded before and after, consistent with a legitimately unfinished render, and the repeated handoff suppression candidates concern objective trigger cadence that a managed document cannot change.'
+  review_after: 2026-12-19T10:32:39.931343+00:00
+  reviewed_at: 2026-12-05T10:32:39.931343+00:00
+  run_id: sirun_065981ebf39d4e0994177805ed66aa80
