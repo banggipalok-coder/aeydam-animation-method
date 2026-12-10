@@ -64,12 +64,13 @@ Detail per tahap ada di [`docs/`](docs/):
 
 ## Isi repo
 
-Repo ini hanya berisi skill dan karya **Adam/AEYDAM sendiri**. Skill
-pihak ketiga (mis. motion graphics Nalarka, dokumentasi resmi
-Remotion, earshot) **tidak** disertakan — bila disebut, hanya sebagai
-referensi eksternal.
+Repo ini berisi skill dan karya **Adam/AEYDAM sendiri**, ditambah —
+atas izin Adam — skill pihak ketiga **Remotion** (dokumentasi resmi)
+dan **Earshot** (tool SFX) yang memang dipakai dalam pipeline AEYDAM.
+Skill pihak ketiga lain (mis. motion graphics Nalarka) **tidak**
+disertakan — bila disebut, hanya sebagai referensi eksternal.
 
-### Skill (`skills/`, 18 skill)
+### Skill Adam (`skills/`, 18 skill)
 
 | Skill | Fungsi |
 |---|---|
@@ -83,6 +84,31 @@ referensi eksternal.
 | kacaurus-story | Analisis cerita episodik Adam (referensi saja) |
 | papercut-build/explainer/hook/qa/script/setup/storyboard/strategy/voice | Pipeline papercut per tahap |
 | stickman-world-short-v2 | Stickman 2D × dunia kartun 3D |
+
+### Skill pihak ketiga yang disertakan atas izin Adam (`skills/`, 15 skill)
+
+Atribusi dan lisensi asli masing-masing dipertahankan apa adanya di
+foldernya; kepemilikan tetap pada pemilik aslinya, bukan Adam/AEYDAM.
+
+| Skill | Asal | Fungsi |
+|---|---|---|
+| earshot-sfx | Earshot (Leonxlnx/earshot) | SFX text-to-WAV CPU-only, katalog 922 desain |
+| remotion-best-practices | Dokumentasi resmi Remotion | Router semua skill Remotion |
+| remotion-captions | Dokumentasi resmi Remotion | Transkripsi, tampil, dan animasi caption |
+| remotion-create | Dokumentasi resmi Remotion | Membuat video Remotion baru |
+| remotion-docs | Dokumentasi resmi Remotion | Mencari dokumentasi Remotion |
+| remotion-elements | Dokumentasi resmi Remotion | Install Elements/komponen siap pakai |
+| remotion-interactivity | Dokumentasi resmi Remotion | Markup yang bisa diedit di Studio |
+| remotion-license | Dokumentasi resmi Remotion | Info lisensi Remotion |
+| remotion-maps | Dokumentasi resmi Remotion | Animasi peta |
+| remotion-markup | Dokumentasi resmi Remotion | Markup, animasi, dan efek |
+| remotion-multimedia | Dokumentasi resmi Remotion | Mediabunny: durasi audio, dimensi video |
+| remotion-render | Dokumentasi resmi Remotion | Export video/still/timeline |
+| remotion-saas | Dokumentasi resmi Remotion | Membangun app dengan Remotion |
+| remotion-studio | Dokumentasi resmi Remotion | Preview di Remotion Studio |
+| remotion-upgrade | Dokumentasi resmi Remotion | Upgrade Remotion dan paket terkait |
+
+Total `skills/`: **33 skill** (18 Adam + 15 pihak ketiga di atas).
 
 ### Semua part yang sudah dibuat
 
@@ -114,4 +140,5 @@ pernah disimpan di repo.
 
 ## Lisensi
 
-MIT — lihat [LICENSE](LICENSE).
+Karya Adam/AEYDAM: MIT — lihat [LICENSE](LICENSE). Skill pihak ketiga
+(Remotion, Earshot) mengikuti lisensi dan atribusi aslinya masing-masing.
