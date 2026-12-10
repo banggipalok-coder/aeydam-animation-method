@@ -113,7 +113,9 @@ Total `skills/`: **33 skill** (18 Adam + 15 pihak ketiga di atas).
 ### Semua part yang sudah dibuat
 
 - **What If EP01–EP05** — [docs/what-if-ep01-ep05.md](docs/what-if-ep01-ep05.md),
-  kode di `examples/whatif-ep01/` … `examples/whatif-ep05-v12/`.
+  kode di `examples/whatif-ep01/` … `examples/whatif-ep05-v12/`,
+  contact sheet final tiap episode di `docs/what-if/sheets/`
+  (tersemat di dokumen What If).
 - **AEYDAM Universe Chapter 01 EP01–EP12 + Batch 01–08/SDK** —
   [docs/chapter-01/README.md](docs/chapter-01/README.md),
   kode di `examples/universe-ch01/`.

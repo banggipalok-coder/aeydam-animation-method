@@ -6,6 +6,10 @@ GitHub Actions (20 chunk). Kode engine representatif ada di
 [`../examples/`](../examples/).
 
 ## EP01 — Bagaimana Jika Semua Orang Mendapat Rp1 Miliar?
+
+![Contact sheet EP01 — Paket 03 final, QC 88,5/100](what-if/sheets/ep01-contact-sheet.jpg)
+
+*Contact sheet EP01, versi final Paket 03, QC 88,5/100.*
 - Paket 03, 2.015 frame, 67,17 detik. QC **88,5/100**, audio −14,49 LUFS.
 - Pelajaran: rambut/identitas karakter menyimpang dari master; Adam
   menyetujui sekali ini saja ("anggap saja orang lain, next jangan
@@ -18,6 +22,10 @@ GitHub Actions (20 chunk). Kode engine representatif ada di
 - Kode: `examples/whatif-ep01/`
 
 ## EP02 — Bagaimana Jika Indonesia Bersalju?
+
+![Contact sheet EP02 — final QC96C, QC 96/100](what-if/sheets/ep02-contact-sheet.jpg)
+
+*Contact sheet EP02, versi final QC96C (overlay-free), QC 96/100.*
 - Revisi overlay-free diterbitkan 2026-12-08, QC 96 (lantai saat itu).
 - Pelajaran: cek **semua frame MP4 aktual**, bukan stills; dilarang
   overlay tempelan (horizon tempelan harus dihapus dari kode);
@@ -29,6 +37,10 @@ GitHub Actions (20 chunk). Kode engine representatif ada di
 - Kode: `examples/whatif-ep02/`
 
 ## EP03 — Bagaimana Jika Hujan Lebat 3 Hari Tanpa Berhenti?
+
+![Contact sheet EP03 — final, QC 97/100](what-if/sheets/ep03-contact-sheet.jpg)
+
+*Contact sheet EP03 (60 frame), versi final, QC 97/100.*
 - Konteks peringatan BMKG 15 provinsi 8–10 Des 2026 (termasuk
   Sulawesi Utara) — prakiraan/peringatan, bukan kepastian.
 - 2.065 frame, 68,9 detik, QC **97/100** — lantai kualitas What If.
@@ -39,6 +51,10 @@ GitHub Actions (20 chunk). Kode engine representatif ada di
 - Kode: `examples/whatif-ep03/`
 
 ## EP04 — Bagaimana Jika Nyamuk Menghisap Lemak, Bukan Darah?
+
+![Contact sheet EP04 — v4 publish, QC 91/100](what-if/sheets/ep04-contact-sheet.jpg)
+
+*Contact sheet EP04 (17 scene), v4 versi publish pengecualian, QC jujur 91/100.*
 - VO 67,64 detik. Render pertama diklaim QC 97 dari stills, diterbitkan,
   lalu Adam menemukan glitch + gerakan berulang di hampir semua scene →
   **dihapus dari semua platform dan diperbaiki**. v2/v3 ditolak
@@ -57,6 +73,10 @@ GitHub Actions (20 chunk). Kode engine representatif ada di
 - Kode: `examples/whatif-ep04/` (termasuk dokumen diagnosis glitch).
 
 ## EP05 — Bagaimana Jika Suami yang Harus Hamil?
+
+![Sheet EP05 — V12 publish, QC 95/100](what-if/sheets/ep05-contact-sheet.jpg)
+
+*Sheet final EP05, V12 versi publish, QC 95/100.*
 - 86,60 detik, 2.598 frame. Iterasi QC 88 → 91 → klaim 95 ditarik
   (tangan terbalik/ganda, proporsi) → jujur 92 → orientasi orang
   terbalik diperbaiki (93) → tangan menggenggam nonhuman (94) →
