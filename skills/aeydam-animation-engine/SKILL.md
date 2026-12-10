@@ -3,7 +3,7 @@ name: aeydam_animation_engine
 description: Mesin produksi animasi AEYDAM GROUP — rig DAM, asset library, engine 2D/2.5D, visual QC, standar master revision, pacing 1-2 detik. Pakai untuk semua video motion graphic AEYDAM.
 ---
 # AEYDAM Animation Engine
-Fondasi: workspace/goals/aeydam-group-company-space/files/content-factory/pipeline/
+Fondasi: ~/workspace/goals/aeydam-group-company-space/files/content-factory/pipeline/
 Baca MASTER-REVISION-STANDARD.md + AUDIT-FONDASI.md sebelum produksi.
 ## Teknologi
 Python venv pipeline/.venv (Pillow 13, OpenCV, SciPy, CairoSVG, Faster-Whisper), FFmpeg 8.1.2,
@@ -84,13 +84,13 @@ assets/v4/*stylized* + assets.v4_stylized (true layered, pendukung layer
 kepala/badan/lengan/kaki/kedip, pedagang sama sepanjang transaksi).
 Art direction test 3 komposisi dulu sebelum benchmark baru.
 ## Karakter utama Adam (2026-12-06, menggantikan DAM huruf A)
-Baca skill aeydam-character-adam + workspace/aeydam-character/PELAJARAN-KARAKTER.md.
+Baca skill aeydam-character-adam + ~/workspace/aeydam-character/PELAJARAN-KARAKTER.md.
 Master jas lab putih/kaus navy/rambut hitam belah tengah, SVG berlayer 4 sudut,
 rig FK/IK, ekspresi/tangan/viseme depan, secondary motion, library 8 gerak.
-Paket asli workspace/aeydam-character/packages/, terurai extracted/.
+Paket asli ~/workspace/aeydam-character/packages/, terurai extracted/.
 Jangan buat ulang karakter mandiri; produksi HOLD sampai benchmark+gate CEO.
 ## Cinematic Benchmark v1.0 (2026-12-06)
-Baca skill aeydam-cinematic-benchmark + workspace/aeydam-cinematic-benchmark/PELAJARAN-CINEMATIC-BENCHMARK.md.
+Baca skill aeydam-cinematic-benchmark + ~/workspace/aeydam-cinematic-benchmark/PELAJARAN-CINEMATIC-BENCHMARK.md.
 Standar baru: satu dunia XYZ, kamera posisi/target FOV tetap, cutaway interior-eksterior,
 anchor objek untuk label/spotlight/airflow, karakter Adam billboard berig, typography
 outline, audio cue frame. Render Remotion benchmark terverifikasi 1080x1920/540 frame;

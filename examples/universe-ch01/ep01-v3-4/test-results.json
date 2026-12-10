@@ -1,0 +1,23 @@
+{
+  "frames": 2250,
+  "actorFrames": 1520,
+  "shots": 18,
+  "dialogue": 10,
+  "deterministic": true,
+  "depthOrder": true,
+  "meshFiles": 4,
+  "remotionActual": "NOT_RUN",
+  "publish": "HOLD",
+  "revision": "3.2",
+  "materialTriangleCounts": {
+    "0": 116401,
+    "1": 1188,
+    "-3": 1236,
+    "-1": 5018,
+    "-4": 2388,
+    "-2": 1794
+  },
+  "beamIntersectionTests": "PASS",
+  "materialBufferTest": "PASS",
+  "renderedSampleFrames": 19
+}

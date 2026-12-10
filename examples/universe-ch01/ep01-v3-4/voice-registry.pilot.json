@@ -1,0 +1,13 @@
+{
+  "provider": "elevenlabs.io (resmi, bukan elevenlabsofficial)",
+  "status": "PENDING_APPROVAL",
+  "note": "Bukan voice lock final. Free menolak Voice Library via API; kandidat Indonesia Andi/Dakocan/Putri/Bian/Ahmad belum bisa diaudisi kalimat uji tanpa paket berbayar. Tidak ada pembelian. Pilot memakai premade yang dapat diakses, konsisten di seluruh pilot.",
+  "model_id": "eleven_multilingual_v2",
+  "roles": [
+    {"character_id":"CHR-001","role":"Adam","voice_name":"Will","voice_id":"<VOICE_ID_ADAM>","approved":false,"lines":9},
+    {"character_id":"VO-NAR","role":"Narator","voice_name":"Roger","voice_id":"<VOICE_ID_NARATOR>","approved":false,"lines":1},
+    {"character_id":"CHR-002","role":"Raka","voice_name":"Dakocan (kandidat)","voice_id":"<VOICE_ID_KANDIDAT_RAKA>","approved":false,"status":"PENDING_AUDITION_ACCESS"},
+    {"character_id":"CHR-003","role":"Nara","voice_name":"Putri Maharani (kandidat)","voice_id":"<VOICE_ID_KANDIDAT_NARA>","approved":false,"status":"PENDING_AUDITION_ACCESS"},
+    {"character_id":"SYS-001","role":"ECHO","voice_name":"Bian (kandidat)","voice_id":"<VOICE_ID_KANDIDAT_ECHO>","approved":false,"status":"PENDING_AUDITION_ACCESS"}
+  ]
+}

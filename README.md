@@ -64,19 +64,38 @@ Detail per tahap ada di [`docs/`](docs/):
 
 ## Isi repo
 
-- `docs/` — metode detail per tahap (tulisan sendiri, diringkas dari
-  praktik produksi nyata).
-- `skills/` — skill/playbook yang dipakai sehari-hari: standar serial,
-  karakter, benchmark sinematik, engine animasi, SFX, motion graphics,
-  gerbang kebenaran render, render resumable, dan skill Remotion.
-  Referensi path lokal, akun, dan kredensial sudah dibersihkan;
-  voice ID diganti placeholder.
-- `examples/whatif-ep03/` — contoh engine nyata dari episode
-  "Bagaimana jika hujan lebat turun 3 hari tanpa berhenti di kotamu?"
-  yang lulus QC visual tertinggi kami: raster mesh, rig karakter,
-  HUD, tools geometri/audio, dan workflow render GitHub Actions.
-  Tanpa `node_modules`, tanpa aset audio/set biner besar (dibangkitkan
-  ulang oleh tools), tanpa file pribadi.
+Repo ini hanya berisi skill dan karya **Adam/AEYDAM sendiri**. Skill
+pihak ketiga (mis. motion graphics Nalarka, dokumentasi resmi
+Remotion, earshot) **tidak** disertakan — bila disebut, hanya sebagai
+referensi eksternal.
+
+### Skill (`skills/`, 18 skill)
+
+| Skill | Fungsi |
+|---|---|
+| aeydam-universe | Standar serial AEYDAM Universe |
+| aeydam-character-adam | Karakter Adam + identity gate |
+| aeydam-cinematic-benchmark | Standar benchmark sinematik |
+| aeydam-animation-engine | Engine animasi AEYDAM |
+| animation_render_truth_gate | Gerbang kebenaran render |
+| resumable_long_renders | Render panjang resumable per frame/shot |
+| blender-animation | Gerakan karakter blocky Blender |
+| kacaurus-story | Analisis cerita episodik Adam (referensi saja) |
+| papercut-build/explainer/hook/qa/script/setup/storyboard/strategy/voice | Pipeline papercut per tahap |
+| stickman-world-short-v2 | Stickman 2D × dunia kartun 3D |
+
+### Semua part yang sudah dibuat
+
+- **What If EP01–EP05** — [docs/what-if-ep01-ep05.md](docs/what-if-ep01-ep05.md),
+  kode di `examples/whatif-ep01/` … `examples/whatif-ep05-v12/`.
+- **AEYDAM Universe Chapter 01 EP01–EP12 + Batch 01–08/SDK** —
+  [docs/chapter-01/README.md](docs/chapter-01/README.md),
+  kode di `examples/universe-ch01/`.
+- **Karhutla Part 1–2, papercut EP01–EP02, Blender EP01–EP02,
+  stickman, clip Rine** — [docs/seri-lain/README.md](docs/seri-lain/README.md).
+
+Tanpa `node_modules`, tanpa MP4/frame render, tanpa aset audio biner
+besar, tanpa file pribadi/kredensial.
 
 ## Mulai dari contoh
 
@@ -95,6 +114,4 @@ pernah disimpan di repo.
 
 ## Lisensi
 
-MIT — lihat [LICENSE](LICENSE). Skill Remotion di `skills/remotion-*`
-mengikuti lisensi Remotion masing-masing; periksa sebelum pemakaian
-komersial.
+MIT — lihat [LICENSE](LICENSE).

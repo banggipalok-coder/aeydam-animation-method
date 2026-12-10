@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "name": "aeydam-universe-ch01-ep01-v3-4",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:ep01-v3": "remotion render src/index.ts AEY-CH01-EP01-V3 out/AEY-CH01-EP01-V3.mp4 --codec=h264 --crf=18 --concurrency=3",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests.mjs",
+    "render:ep01-v3-3": "remotion render src/index.ts AEY-CH01-EP01-V3 out/AEY-CH01-EP01-V3-3.mp4 --codec=h264 --crf=18 --concurrency=3 --timeout=180000",
+    "render:preview-v3-3": "remotion render src/index.ts AEY-CH01-EP01-V3 out/AEY-CH01-EP01-V3-3-preview-5s.mp4 --codec=h264 --crf=18 --concurrency=3 --frames=1880-2029 --timeout=180000",
+    "render:ep01-v3-4": "remotion render src/index.ts AEY-CH01-EP01-V3 out/AEY-CH01-EP01-V3-4.mp4 --codec=h264 --crf=18 --concurrency=3 --timeout=180000",
+    "render:preview-v3-4": "remotion render src/index.ts AEY-CH01-EP01-V3 out/AEY-CH01-EP01-V3-4-preview-wake-5s.mp4 --codec=h264 --crf=18 --concurrency=3 --frames=390-539 --timeout=180000",
+    "check:contact": "node tools/contact/check-contact.mjs"
+  },
+  "version": "3.4.0"
+}

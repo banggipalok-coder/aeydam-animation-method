@@ -14,8 +14,8 @@ permanen. Produksi massal dan perubahan sistem lama menunggu arsitektur disepaka
 
 Baca juga `aeydam-character-adam`, `aeydam-cinematic-benchmark`,
 `motion-graphics-by-nalarka`, dan `animation_render_truth_gate`.
-Evaluasi lengkap: `workspace/aeydam-story-benchmark/EVALUASI-AEYDAM-UNIVERSE.md`.
-Project contoh terverifikasi: `workspace/aeydam-story-benchmark/project/`.
+Evaluasi lengkap: `~/workspace/aeydam-story-benchmark/EVALUASI-AEYDAM-UNIVERSE.md`.
+Project contoh terverifikasi: `~/workspace/aeydam-story-benchmark/project/`.
 
 ## Bukti benchmark
 
@@ -78,34 +78,34 @@ kontak tangan-properti belum presisi, suara final dan sistem kontinuitas/QC/
 publikasi/analitik belum dibangun. Jangan klaim production-ready dari benchmark.
 
 ## Batch 01 Character Visual v1 (2026-12-06)
-Lihat workspace/aeydam-universe-ch01/BATCH01-PELAJARAN.md. Raka/Nara + 4 crowd non-canon, VISUAL_REVIEW belum approved. Canvas 410x810, 4 sudut, 12 ekspresi depan. Rig/animasi Batch02, jangan pakai produksi sebelum CEO approve.
+Lihat ~/workspace/aeydam-universe-ch01/BATCH01-PELAJARAN.md. Raka/Nara + 4 crowd non-canon, VISUAL_REVIEW belum approved. Canvas 410x810, 4 sudut, 12 ekspresi depan. Rig/animasi Batch02, jangan pakai produksi sebelum CEO approve.
 
 ## Batch 02 Character Rig & Animation v1 (2026-12-06)
-Lihat workspace/aeydam-universe-ch01/BATCH02-PELAJARAN.md. ANIMATION_REVIEW belum approved, produksi HOLD. Rig bersama 7 karakter (Adam+Raka/Nara/crowd), 4 sudut, 12 gestur, 10 viseme, 8 klip walk/run/sit/talk/point/think/surprise/object terverifikasi test/typecheck/render Remotion 870 frame. Pose fungsi murni frame lokal track/anticipation/eye-lead/settle, gait stance diam ruang dunia + IK tulang artwork, attachment FK tangan, secondary lag frame-pure. Ekspresi/tangan/viseme depan saja; belum multikarakter/serah objek/lighting scene (Batch 03).
+Lihat ~/workspace/aeydam-universe-ch01/BATCH02-PELAJARAN.md. ANIMATION_REVIEW belum approved, produksi HOLD. Rig bersama 7 karakter (Adam+Raka/Nara/crowd), 4 sudut, 12 gestur, 10 viseme, 8 klip walk/run/sit/talk/point/think/surprise/object terverifikasi test/typecheck/render Remotion 870 frame. Pose fungsi murni frame lokal track/anticipation/eye-lead/settle, gait stance diam ruang dunia + IK tulang artwork, attachment FK tangan, secondary lag frame-pure. Ekspresi/tangan/viseme depan saja; belum multikarakter/serah objek/lighting scene (Batch 03).
 
 ## Batch 03 — Acting & Interaction (2026-12-06)
-Latihan non-canon 24d Adam-Raka 03:17 terverifikasi render Remotion 720 frame. Pelajaran: activeLine per frame menentukan pembicara, pendengar bereaksi tanpa lip-sync palsu; viseme dari timestamp fonem audio aktual; event envelope bertujuan (phone/point/notice/alarm/stop/react/nod/talk) bukan sinus; track kepala/badan authored, eye-lead, ekspresi per beat, blink beda per aktor; objek di tangan sejak frame pertama anti-teleport; 8 shot two-shot/medium/insert/reaksi/finale. Batasan: depan saja, gaze offset, kamera 2D crop, stance tunggal, eSpeak uji timing. Detail: workspace/aeydam-universe-ch01/BATCH03-PELAJARAN.md. Produksi HOLD.
+Latihan non-canon 24d Adam-Raka 03:17 terverifikasi render Remotion 720 frame. Pelajaran: activeLine per frame menentukan pembicara, pendengar bereaksi tanpa lip-sync palsu; viseme dari timestamp fonem audio aktual; event envelope bertujuan (phone/point/notice/alarm/stop/react/nod/talk) bukan sinus; track kepala/badan authored, eye-lead, ekspresi per beat, blink beda per aktor; objek di tangan sejak frame pertama anti-teleport; 8 shot two-shot/medium/insert/reaksi/finale. Batasan: depan saja, gaze offset, kamera 2D crop, stance tunggal, eSpeak uji timing. Detail: ~/workspace/aeydam-universe-ch01/BATCH03-PELAJARAN.md. Produksi HOLD.
 
 ## Batch 04 — ECHO System (2026-12-06)
-SYS-001 UI reusable terverifikasi render Remotion 600 frame. Detail: workspace/aeydam-universe-ch01/BATCH04-PELAJARAN.md. Panel SVG murni 6 state (idle/boot/detected/map/warning/recovery), warna semantik cyan/red/amber, voice bars RMS audio aktual jendela 35 frame (bukan sinus; ganti audio wajib ganti RMS+cue), registry canon 001 Raka tidak stabil/002 Adam stabil/1 saluran/snapshot 03:17 dikunci tes, mark lingkaran identitas tanpa tubuh, shot=state naratif satu informasi per beat. Batasan: eSpeak uji timing (Bian belum audition/terkunci), hologram kota skema placeholder bukan peta Arunika, lab 2D sementara bukan XYZ, Adam reaksi depan saja. ECHO REVIEW, produksi HOLD.
+SYS-001 UI reusable terverifikasi render Remotion 600 frame. Detail: ~/workspace/aeydam-universe-ch01/BATCH04-PELAJARAN.md. Panel SVG murni 6 state (idle/boot/detected/map/warning/recovery), warna semantik cyan/red/amber, voice bars RMS audio aktual jendela 35 frame (bukan sinus; ganti audio wajib ganti RMS+cue), registry canon 001 Raka tidak stabil/002 Adam stabil/1 saluran/snapshot 03:17 dikunci tes, mark lingkaran identitas tanpa tubuh, shot=state naratif satu informasi per beat. Batasan: eSpeak uji timing (Bian belum audition/terkunci), hologram kota skema placeholder bukan peta Arunika, lab 2D sementara bukan XYZ, Adam reaksi depan saja. ECHO REVIEW, produksi HOLD.
 
 ## Batch 05 — Residential Environment (2026-12-06)
-Detail: workspace/aeydam-universe-ch01/BATCH05-PELAJARAN.md. Lima builder LOC-001/002/003 satu denah/koordinat dunia (pintu x=2.65, jalan z=10, snapshot 03:17), renderer perspektif CPU SVG FOV 48°, 4 preset cahaya, benchmark 600 frame 5 shot handoff kamera teras-kompleks kontinu. Cutaway interior, eksterior footprint sama bukan traversable, painter sorting bisa salah oklusi, furnitur geometri prototipe. ENVIRONMENT REVIEW, produksi HOLD, EP01/02 menunggu ACC.
+Detail: ~/workspace/aeydam-universe-ch01/BATCH05-PELAJARAN.md. Lima builder LOC-001/002/003 satu denah/koordinat dunia (pintu x=2.65, jalan z=10, snapshot 03:17), renderer perspektif CPU SVG FOV 48°, 4 preset cahaya, benchmark 600 frame 5 shot handoff kamera teras-kompleks kontinu. Cutaway interior, eksterior footprint sama bukan traversable, painter sorting bisa salah oklusi, furnitur geometri prototipe. ENVIRONMENT REVIEW, produksi HOLD, EP01/02 menunggu ACC.
 
 ## Batch 06 — Arunika City Environment (2026-12-06)
-Detail: workspace/aeydam-universe-ch01/BATCH06-PELAJARAN.md. 17 bangunan LOC-004/005/006, market eksterior-interior footprint sama, mode empty/alive kamera+phase identik (pola kontras EP01 vs EP12), populasi fungsi murni frame (7 pejalan rute + 2 mobil), registry koordinat satu sumber untuk scene/peta/tes, translasi Batch05 [48,0,10] link logis belum kamera kontinu. Terverifikasi test/typecheck/render Remotion 540 frame 1080x1920. Batasan: distrik prototipe, painter sorting aproksimasi, cermin market placeholder belum reveal EP04, interior belum traversable, cahaya palet. CITY REVIEW, produksi HOLD, EP01/02 menunggu ACC.
+Detail: ~/workspace/aeydam-universe-ch01/BATCH06-PELAJARAN.md. 17 bangunan LOC-004/005/006, market eksterior-interior footprint sama, mode empty/alive kamera+phase identik (pola kontras EP01 vs EP12), populasi fungsi murni frame (7 pejalan rute + 2 mobil), registry koordinat satu sumber untuk scene/peta/tes, translasi Batch05 [48,0,10] link logis belum kamera kontinu. Terverifikasi test/typecheck/render Remotion 540 frame 1080x1920. Batasan: distrik prototipe, painter sorting aproksimasi, cermin market placeholder belum reveal EP04, interior belum traversable, cahaya palet. CITY REVIEW, produksi HOLD, EP01/02 menunggu ACC.
 
 ## Batch 07 — Research Facility (2026-12-06)
-Detail: workspace/aeydam-universe-ch01/BATCH07-PELAJARAN.md. Enam zona cutaway LOC-007..011 (eksterior/lab/koridor B1/pusat data/ruang inti/ruang pemulihan), origin lokal per zona + registry anchor/subjek/snapshot 03:17, translasi kota [0,0,-55] link logis belum geometri kontinu, panel ECHO Batch04 di atas footprint Arunika Batch06, state warning→recovery, subtitle cue audio terpisah overlay. Terverifikasi test/typecheck/render Remotion 720 frame 1080x1920. Instalasi terisolasi wajib proxy+CA (NODE_EXTRA_CA_CERTS). Batasan: cutaway tak kontinu, tangga anchor saja, aktor idle depan, pod tanpa animasi, geometri blok sederhana, eSpeak uji timing. FACILITY REVIEW, produksi HOLD, EP01/02 menunggu ACC.
+Detail: ~/workspace/aeydam-universe-ch01/BATCH07-PELAJARAN.md. Enam zona cutaway LOC-007..011 (eksterior/lab/koridor B1/pusat data/ruang inti/ruang pemulihan), origin lokal per zona + registry anchor/subjek/snapshot 03:17, translasi kota [0,0,-55] link logis belum geometri kontinu, panel ECHO Batch04 di atas footprint Arunika Batch06, state warning→recovery, subtitle cue audio terpisah overlay. Terverifikasi test/typecheck/render Remotion 720 frame 1080x1920. Instalasi terisolasi wajib proxy+CA (NODE_EXTRA_CA_CERTS). Batasan: cutaway tak kontinu, tangga anchor saja, aktor idle depan, pod tanpa animasi, geometri blok sederhana, eSpeak uji timing. FACILITY REVIEW, produksi HOLD, EP01/02 menunggu ACC.
 
 ## Batch 07A — Advanced Environment & Geometry v1.1 (2026-12-07)
-Detail: workspace/aeydam-universe-ch01/BATCH07A-PELAJARAN.md. Paket Python+GLB bukan Remotion. Lima builder mesh segitiga nyata (city/residential/bedroom/supermarket/lab) primitif tergrup semantik, 17 ID bangunan canon + registry Batch05-07 dipertahankan, detail fisik frame/sill/mullion/awning/curb/marking/rak-produk/pod. Renderer CPU near-plane clipping + depth per-pixel reciprocal (ganti painter sorting), diffuse+fog, sprite karakter alpha+depth anchor, 6 shot kamera posisi+target smoothstep FOV 48°. GLB statis vertex-color: city 140.664 segitiga, supermarket 12.584, residential 3.064, lab 1.136, bedroom 780. EKSEKUSI DITAHAN: baca README ditandai keamanan sistem, instalasi/jalankan kode menunggu izin eksplisit CEO; belum terverifikasi Muse. Batasan: tanpa shadow/AO/emissive (07B), kamera/VFX (07C), HUD/subtitle (07D), karakter billboard statis belum rig, interior stage lokal belum traversable. GEOMETRY REVIEW, produksi HOLD.
+Detail: ~/workspace/aeydam-universe-ch01/BATCH07A-PELAJARAN.md. Paket Python+GLB bukan Remotion. Lima builder mesh segitiga nyata (city/residential/bedroom/supermarket/lab) primitif tergrup semantik, 17 ID bangunan canon + registry Batch05-07 dipertahankan, detail fisik frame/sill/mullion/awning/curb/marking/rak-produk/pod. Renderer CPU near-plane clipping + depth per-pixel reciprocal (ganti painter sorting), diffuse+fog, sprite karakter alpha+depth anchor, 6 shot kamera posisi+target smoothstep FOV 48°. GLB statis vertex-color: city 140.664 segitiga, supermarket 12.584, residential 3.064, lab 1.136, bedroom 780. EKSEKUSI DITAHAN: baca README ditandai keamanan sistem, instalasi/jalankan kode menunggu izin eksplisit CEO; belum terverifikasi Muse. Batasan: tanpa shadow/AO/emissive (07B), kamera/VFX (07C), HUD/subtitle (07D), karakter billboard statis belum rig, interior stage lokal belum traversable. GEOMETRY REVIEW, produksi HOLD.
 
 ## Batch 07B — Advanced Lighting & Atmosphere (2026-12-07)
-Detail: workspace/aeydam-universe-ch01/BATCH07B-PELAJARAN.md. Paket 35 file 0 symlink diekstrak ke batch07b/, preview kota pagi/sore/malam, jendela menyala selektif, lampu jalan/kendaraan lokal, cahaya jendela kamar, plafon supermarket, layar cyan lab. Pelajaran: pisahkan geometri 07A dari lighting/atmosfer 07B, sumber cahaya beridentitas+posisi dunia agar pool menempel permukaan bukan overlay, preset interior/eksterior berbeda, kontras empty/alive diperkuat jendela/lampu selektif. EKSEKUSI DITAHAN pemeriksaan keamanan sistem; belum terverifikasi Muse, menunggu izin eksplisit CEO. Kamera/VFX 07C dan HUD/subtitle 07D belum. LIGHTING REVIEW, produksi HOLD.
+Detail: ~/workspace/aeydam-universe-ch01/BATCH07B-PELAJARAN.md. Paket 35 file 0 symlink diekstrak ke batch07b/, preview kota pagi/sore/malam, jendela menyala selektif, lampu jalan/kendaraan lokal, cahaya jendela kamar, plafon supermarket, layar cyan lab. Pelajaran: pisahkan geometri 07A dari lighting/atmosfer 07B, sumber cahaya beridentitas+posisi dunia agar pool menempel permukaan bukan overlay, preset interior/eksterior berbeda, kontras empty/alive diperkuat jendela/lampu selektif. EKSEKUSI DITAHAN pemeriksaan keamanan sistem; belum terverifikasi Muse, menunggu izin eksplisit CEO. Kamera/VFX 07C dan HUD/subtitle 07D belum. LIGHTING REVIEW, produksi HOLD.
 
 ## Batch 07A+07B — bedah mendalam (2026-12-07)
-Detail penuh: workspace/aeydam-universe-ch01/BATCH07AB-PELAJARAN-MENDALAM.md
+Detail penuh: ~/workspace/aeydam-universe-ch01/BATCH07AB-PELAJARAN-MENDALAM.md
 (baca sebelum menulis builder/lighting produksi sendiri).
 - Arsitektur: satu dunia mesh, cahaya lapis terpisah. 07B menyalin 07A,
   hanya mengganti nama grup glass:/emit: + lampu teras. State cahaya
@@ -138,7 +138,7 @@ Detail penuh: workspace/aeydam-universe-ch01/BATCH07AB-PELAJARAN-MENDALAM.md
   1080×1920 aktual. HOLD sampai 07C/07D + benchmark akhir CEO.
 
 ## Batch 07C — Cinematic Camera & VFX (2026-12-07)
-Detail penuh: workspace/aeydam-universe-ch01/BATCH07C-PELAJARAN.md
+Detail penuh: ~/workspace/aeydam-universe-ch01/BATCH07C-PELAJARAN.md
 (baca sebelum menulis kamera/VFX produksi sendiri). Paket CPU Python
 288x512, bukan Remotion; diekstrak+bedah baris demi baris, kode paket
 belum dieksekusi Muse, angka dari laporan paket.
@@ -168,7 +168,7 @@ belum dieksekusi Muse, angka dari laporan paket.
   verifikasi 1080x1920. HOLD menunggu 07D + Batch 08.
 
 ## Batch 07D — Narrative HUD & Typography v1.2 CENTERED (2026-12-07)
-Detail penuh: workspace/aeydam-universe-ch01/BATCH07D-PELAJARAN.md
+Detail penuh: ~/workspace/aeydam-universe-ch01/BATCH07D-PELAJARAN.md
 (baca sebelum menulis HUD/subtitle produksi sendiri). Paket Python
 Pillow overlay di atas video 07C 288x512 upscale, preview 540x960,
 bukan Remotion (NOT TESTED); diekstrak+bedah baris demi baris, kode
@@ -210,7 +210,7 @@ belum terpasang di lingkungan Muse, font tidak disertakan paket.
   Produksi HOLD.
 
 ## Master Production SDK v1 / Batch 08 Integration (2026-12-07)
-Detail penuh: workspace/aeydam-universe-ch01/MASTER-SDK-PELAJARAN.md
+Detail penuh: ~/workspace/aeydam-universe-ch01/MASTER-SDK-PELAJARAN.md
 Izin CEO: pelajari dulu, perbaikan kekakuan nanti saat produksi.
 Bedah statis saja, tanpa instal/tes/render Muse; angka tes = laporan
 paket. Produksi HOLD.
@@ -245,7 +245,7 @@ paket. Produksi HOLD.
   src bersih exec/env/fetch/eval/kredensial, tanpa API key.
 
 ## EP01 v3.4 Direction/Audio/Contact System (2026-12-07)
-Project: workspace/aeydam-universe-ch01/ep01-v3-4-direction-audio/project
+Project: ~/workspace/aeydam-universe-ch01/ep01-v3-4-direction-audio/project
 Reusable untuk episode berikut dan What If:
 - Adaptive soundtrack: cue sheet emosi per shot, motif orisinal, layer
   piano/strings/drone/riser/impact + ambience/foley terpisah, sidechain
@@ -275,7 +275,7 @@ sheet EP12: "nurun banget kualitasnya, downgrade". Skor internal bukan bukti
 kualitas; bukti visual (contact sheet/frame aktual di mata CEO) yang
 menentukan. Jadwal rilis minggu depan DITAHAN sampai audit visual jujur +
 revisi lulus penilaian Adam (stills proof dulu sebelum full render).
-Audit: workspace/aeydam-universe-ch01/AUDIT-DOWNGRADE-EP02-EP12.md
+Audit: ~/workspace/aeydam-universe-ch01/AUDIT-DOWNGRADE-EP02-EP12.md
 Teknik reusable terbukti: salin project episode sebelumnya, satu environment/
 sistem baru per episode (kota persimpangan, insert interaktif+TV loop,
 supermarket+cermin selektif, montage jam, Research Center+lab+CCTV,
@@ -287,4 +287,4 @@ Nara Sarah, ECHO River, Narator Roger), render Remotion chunk resumable
 adaptive soundtrack motif D-F-A-E + ducking + stems, caption siap pakai di QC.
 Batas tetap: billboard 2.5D, word timing bukan forced alignment, insert
 canvas di atas raster, audio sintesis belum audisi manusia.
-Detail: workspace/aeydam-universe-ch01/production-ep02-ep12/PRODUCTION-PLAN.md
+Detail: ~/workspace/aeydam-universe-ch01/production-ep02-ep12/PRODUCTION-PLAN.md

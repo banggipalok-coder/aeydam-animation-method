@@ -4,8 +4,8 @@ description: Karakter utama manusia AEYDAM (Adam, rambut hitam belah tengah, jas
 ---
 # Karakter Adam AEYDAM — pelajaran paket ChatGPT (2026-12-06)
 
-Sumber terverifikasi: `workspace/aeydam-character/` (packages/ = 8 ZIP + 4 MP4 preview asli;
-extracted/ = isi terurai). Catatan belajar lengkap: `workspace/aeydam-character/PELAJARAN-KARAKTER.md`.
+Sumber terverifikasi: `~/workspace/aeydam-character/` (packages/ = 8 ZIP + 4 MP4 preview asli;
+extracted/ = isi terurai). Catatan belajar lengkap: `~/workspace/aeydam-character/PELAJARAN-KARAKTER.md`.
 Produksi penuh HOLD. Kode ChatGPT = bahan belajar/standar pembanding, bukan ditempel apa adanya
 untuk produksi; tulis kode sendiri dengan teknik yang sama setelah benchmark disetujui.
 

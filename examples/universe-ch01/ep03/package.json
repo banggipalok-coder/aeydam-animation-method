@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "name": "aeydam-universe-ch01-ep03",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:ep03": "remotion render src/index.ts AEY-CH01-EP03 out/AEY-CH01-EP03.mp4 --codec=h264 --crf=18 --concurrency=3 --timeout=180000",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests.mjs",
+    "check:contact": "node tools/contact/check-contact.mjs"
+  },
+  "version": "1.0.0"
+}

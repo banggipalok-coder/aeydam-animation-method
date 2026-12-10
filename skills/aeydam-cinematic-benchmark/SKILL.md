@@ -5,9 +5,9 @@ description: Standar motion graphics sinematik AEYDAM dari Cinematic Benchmark v
 # AEYDAM Cinematic Benchmark — standar pengembangan
 
 Sumber belajar terverifikasi 2026-12-06:
-`workspace/aeydam-cinematic-benchmark/PELAJARAN-CINEMATIC-BENCHMARK.md` dan
+`~/workspace/aeydam-cinematic-benchmark/PELAJARAN-CINEMATIC-BENCHMARK.md` dan
 `VERIFIKASI-CINEMATIC-BENCHMARK.md`. Project contoh:
-`workspace/aeydam-cinematic-benchmark/project/`. Produksi penuh HOLD sampai CEO
+`~/workspace/aeydam-cinematic-benchmark/project/`. Produksi penuh HOLD sampai CEO
 menyetujui kualitas benchmark. Contoh ChatGPT adalah bahan belajar/standar pembanding;
 untuk produksi, tulis kode dan aset sendiri untuk topik baru.
 

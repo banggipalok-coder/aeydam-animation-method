@@ -1,0 +1,344 @@
+[
+ {
+  "speaker": "Adam",
+  "start_seconds": 1.6,
+  "end_seconds": 5.408,
+  "text": "Pak? Halo...? Kursinya kosong, mesinnya nyala.",
+  "word_timings": [
+   {
+    "word": "Pak?",
+    "start_seconds": 1.6,
+    "end_seconds": 2.125
+   },
+   {
+    "word": "Halo...?",
+    "start_seconds": 2.125,
+    "end_seconds": 2.927
+   },
+   {
+    "word": "Kursinya",
+    "start_seconds": 2.927,
+    "end_seconds": 3.521
+   },
+   {
+    "word": "kosong,",
+    "start_seconds": 3.521,
+    "end_seconds": 4.15
+   },
+   {
+    "word": "mesinnya",
+    "start_seconds": 4.15,
+    "end_seconds": 4.745
+   },
+   {
+    "word": "nyala.",
+    "start_seconds": 4.745,
+    "end_seconds": 5.408
+   }
+  ]
+ },
+ {
+  "speaker": "Adam",
+  "start_seconds": 8.6,
+  "end_seconds": 11.294,
+  "text": "Kopi masih hangat. Kuncinya masih tergantung.",
+  "word_timings": [
+   {
+    "word": "Kopi",
+    "start_seconds": 8.6,
+    "end_seconds": 8.85
+   },
+   {
+    "word": "masih",
+    "start_seconds": 8.85,
+    "end_seconds": 9.154
+   },
+   {
+    "word": "hangat.",
+    "start_seconds": 9.154,
+    "end_seconds": 9.73
+   },
+   {
+    "word": "Kuncinya",
+    "start_seconds": 9.73,
+    "end_seconds": 10.197
+   },
+   {
+    "word": "masih",
+    "start_seconds": 10.197,
+    "end_seconds": 10.501
+   },
+   {
+    "word": "tergantung.",
+    "start_seconds": 10.501,
+    "end_seconds": 11.294
+   }
+  ]
+ },
+ {
+  "speaker": "Adam",
+  "start_seconds": 12.2,
+  "end_seconds": 14.847,
+  "text": "Orangnya pergi... atau hilang di tengah jalan?",
+  "word_timings": [
+   {
+    "word": "Orangnya",
+    "start_seconds": 12.2,
+    "end_seconds": 12.653
+   },
+   {
+    "word": "pergi...",
+    "start_seconds": 12.653,
+    "end_seconds": 13.265
+   },
+   {
+    "word": "atau",
+    "start_seconds": 13.265,
+    "end_seconds": 13.508
+   },
+   {
+    "word": "hilang",
+    "start_seconds": 13.508,
+    "end_seconds": 13.856
+   },
+   {
+    "word": "di",
+    "start_seconds": 13.856,
+    "end_seconds": 13.993
+   },
+   {
+    "word": "tengah",
+    "start_seconds": 13.993,
+    "end_seconds": 14.341
+   },
+   {
+    "word": "jalan?",
+    "start_seconds": 14.341,
+    "end_seconds": 14.847
+   }
+  ]
+ },
+ {
+  "speaker": "Adam",
+  "start_seconds": 16.4,
+  "end_seconds": 18.025,
+  "text": "Halo? Ada orang di toko ini?",
+  "word_timings": [
+   {
+    "word": "Halo?",
+    "start_seconds": 16.4,
+    "end_seconds": 16.829
+   },
+   {
+    "word": "Ada",
+    "start_seconds": 16.829,
+    "end_seconds": 17.008
+   },
+   {
+    "word": "orang",
+    "start_seconds": 17.008,
+    "end_seconds": 17.287
+   },
+   {
+    "word": "di",
+    "start_seconds": 17.287,
+    "end_seconds": 17.417
+   },
+   {
+    "word": "toko",
+    "start_seconds": 17.417,
+    "end_seconds": 17.646
+   },
+   {
+    "word": "ini?",
+    "start_seconds": 17.646,
+    "end_seconds": 18.025
+   }
+  ]
+ },
+ {
+  "speaker": "Adam",
+  "start_seconds": 25.0,
+  "end_seconds": 27.74,
+  "text": "Lampu lalu lintasnya masih kerja. Buat siapa?",
+  "word_timings": [
+   {
+    "word": "Lampu",
+    "start_seconds": 25.0,
+    "end_seconds": 25.312
+   },
+   {
+    "word": "lalu",
+    "start_seconds": 25.312,
+    "end_seconds": 25.568
+   },
+   {
+    "word": "lintasnya",
+    "start_seconds": 25.568,
+    "end_seconds": 26.103
+   },
+   {
+    "word": "masih",
+    "start_seconds": 26.103,
+    "end_seconds": 26.415
+   },
+   {
+    "word": "kerja.",
+    "start_seconds": 26.415,
+    "end_seconds": 26.949
+   },
+   {
+    "word": "Buat",
+    "start_seconds": 26.949,
+    "end_seconds": 27.205
+   },
+   {
+    "word": "siapa?",
+    "start_seconds": 27.205,
+    "end_seconds": 27.74
+   }
+  ]
+ },
+ {
+  "speaker": "Adam",
+  "start_seconds": 30.3,
+  "end_seconds": 32.25,
+  "text": "Ini bukan cuma kompleks rumah gue.",
+  "word_timings": [
+   {
+    "word": "Ini",
+    "start_seconds": 30.3,
+    "end_seconds": 30.497
+   },
+   {
+    "word": "bukan",
+    "start_seconds": 30.497,
+    "end_seconds": 30.804
+   },
+   {
+    "word": "cuma",
+    "start_seconds": 30.804,
+    "end_seconds": 31.056
+   },
+   {
+    "word": "kompleks",
+    "start_seconds": 31.056,
+    "end_seconds": 31.527
+   },
+   {
+    "word": "rumah",
+    "start_seconds": 31.527,
+    "end_seconds": 31.834
+   },
+   {
+    "word": "gue.",
+    "start_seconds": 31.834,
+    "end_seconds": 32.25
+   }
+  ]
+ },
+ {
+  "speaker": "Adam",
+  "start_seconds": 41.0,
+  "end_seconds": 43.461,
+  "text": "Raka, angkat dong. Tolong, sekali ini aja.",
+  "word_timings": [
+   {
+    "word": "Raka,",
+    "start_seconds": 41.0,
+    "end_seconds": 41.355
+   },
+   {
+    "word": "angkat",
+    "start_seconds": 41.355,
+    "end_seconds": 41.685
+   },
+   {
+    "word": "dong.",
+    "start_seconds": 41.685,
+    "end_seconds": 42.115
+   },
+   {
+    "word": "Tolong,",
+    "start_seconds": 42.115,
+    "end_seconds": 42.571
+   },
+   {
+    "word": "sekali",
+    "start_seconds": 42.571,
+    "end_seconds": 42.901
+   },
+   {
+    "word": "ini",
+    "start_seconds": 42.901,
+    "end_seconds": 43.081
+   },
+   {
+    "word": "aja.",
+    "start_seconds": 43.081,
+    "end_seconds": 43.461
+   }
+  ]
+ },
+ {
+  "speaker": "Adam",
+  "start_seconds": 50.6,
+  "end_seconds": 52.55,
+  "text": "Sekota kosong? Nggak mungkin.",
+  "word_timings": [
+   {
+    "word": "Sekota",
+    "start_seconds": 50.6,
+    "end_seconds": 50.974
+   },
+   {
+    "word": "kosong?",
+    "start_seconds": 50.974,
+    "end_seconds": 51.575
+   },
+   {
+    "word": "Nggak",
+    "start_seconds": 51.575,
+    "end_seconds": 51.892
+   },
+   {
+    "word": "mungkin.",
+    "start_seconds": 51.892,
+    "end_seconds": 52.55
+   }
+  ]
+ },
+ {
+  "speaker": "Adam",
+  "start_seconds": 63.4,
+  "end_seconds": 65.211,
+  "text": "Loh... ini nomor gue sendiri.",
+  "word_timings": [
+   {
+    "word": "Loh...",
+    "start_seconds": 63.4,
+    "end_seconds": 63.911
+   },
+   {
+    "word": "ini",
+    "start_seconds": 63.911,
+    "end_seconds": 64.103
+   },
+   {
+    "word": "nomor",
+    "start_seconds": 64.103,
+    "end_seconds": 64.401
+   },
+   {
+    "word": "gue",
+    "start_seconds": 64.401,
+    "end_seconds": 64.593
+   },
+   {
+    "word": "sendiri.",
+    "start_seconds": 64.593,
+    "end_seconds": 65.211
+   }
+  ]
+ }
+]

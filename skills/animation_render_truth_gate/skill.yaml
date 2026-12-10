@@ -7,20 +7,16 @@ skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - message:assistant-msg-e8524f4c-e598-41b3-894d-051a22e6e632
-  - message:334f2a69-7e4c-4f64-b209-bdefe35e730b
-  - message:472b0a3a-2100-4079-be28-b9194d6b9518
-  - message:7f987021-30af-4937-8a77-3f28856f9a9b
-  - message:assistant-msg-f39b3cea-7d6c-48ec-ae20-6bed4e45f5e1
-  - message:33bb4594-d72a-476f-bfaf-06b52c1edb16
-  - message:assistant-msg-0cab9d9f-7063-49c2-9b52-1e76f7ea83df
-  - message:f5827fe8-38d6-4c4a-98c6-3868017c0cc9
+  - ~/MEMORY.md
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  - message:assistant-msg-01a252e4-e0d1-7d84-b83a-84e4394612f3
+  - ~/workspace/custom-skills/animation_render_truth_gate/SKILL.md
   measurement:
-    proxy_metric_id: animation_claim_and_visual_gate_pass_rate
-    success_criterion: During the window, every animation benchmark or ready or final claim includes actual renderer provenance and a reference contact sheet comparison, with zero later corrections that a named engine or skill was not actually used and zero ready or publishable claims based only on a score, tests, frame count, or file existence. If no animation benchmark occurs, the result is insufficient evidence rather than success.
+    proxy_metric_id: user_caught_animation_defects_after_qc_claim
+    success_criterion: Across at least three animation episodes or videos in the window, every QC, ready, or publishable claim is backed by sequential frame strips from the actual exported MP4 covering every shot, enlarged hand, prop grip, face, and crowd crops, a character height percentage table, and an identity side by side check, with zero motion or anatomy defects first caught by the user after the claim, zero QC score retractions, and zero emergency unpublishes. Fewer than three episodes or videos is insufficient evidence rather than success.
     window_days: 14
   needs_review: false
-  rationale: The evidence shows repeated animation cycles where internal quality claims and named technology did not match the visible result or the actual production path. One admission states the benchmark used Python and Pillow rather than the claimed Remotion path, with installed skills not applied and regressions from patching the same core (message:assistant-msg-e8524f4c-e598-41b3-894d-051a22e6e632). A high internal score also preceded a correction that the scene was empty, dark, static, and weak in evidence and hook (message:7f987021-30af-4937-8a77-3f28856f9a9b; message:assistant-msg-f39b3cea-7d6c-48ec-ae20-6bed4e45f5e1). The user then required stills before final output and direct proof of hooks, rig, layers, camera, render path, skills, and regressions (message:f5827fe8-38d6-4c4a-98c6-3868017c0cc9; message:472b0a3a-2100-4079-be28-b9194d6b9518), and set Quality First with the reference as the passing standard (message:334f2a69-7e4c-4f64-b209-bdefe35e730b). Existing unmanaged animation skills cover production, character construction, and contact sheets, but they do not provide one cross project claim gate that separates installed, available, tested, applied, and actually rendered. This managed skill adds that missing provenance and visual decision gate without replacing those production skills or repeating the resumable render skill already inside its measurement window.
-  review_after: 2026-12-20T11:03:39.918317+00:00
-  reviewed_at: 2026-12-06T11:03:39.918317+00:00
-  run_id: sirun_395b9431d31242fab2ff9e5ed182a414
+  rationale: 'The current managed gate already says stills are a first pass and hands must be connected, yet the newest window repeated the same failure shape at a finer grain. What If EP04 was claimed at QC97 and published, then Adam caught glitching and repeated movements across scenes and ordered deletion, and later iterations still drew glitch reports. What If EP05 was repeatedly claimed at or near QC95 while Adam caught a reversed hand grip, weird and doubled hands, and reversed scary crowd people, forcing score withdrawals to an honest 92 and leaving the episode unpublished. The standing record in ~/MEMORY.md states the lesson plainly for EP05: animation QC requires playback or sequential frames plus a motion gate, not stills. The gap is operational specificity. The existing text allows start, middle, and end frames plus generic connected hands, and numeric frame audits were treated as reassurance. This update keeps the same skill and measurement proxy but requires sequential strips inspected in time order, enlarged anatomy and grip crops with thumb side and wrist checks, sign and mirror checks, gesture cycle and chunk boundary glitch checks, a ban on anchoring scores to the user target, and fatal score caps for reversed, doubled, or blob hands and glitching gestures. Other signals did not justify a second change: cron runs had zero failures, the 120 tool failures carry no recurring mechanism beyond generic exec, browser, and login failures, makefun and resumable render skills remain inside their windows, and repeated handoff suppression concerns trigger cadence a managed document cannot change.'
+  review_after: 2026-12-23T10:32:39.351920+00:00
+  reviewed_at: 2026-12-09T10:32:39.351920+00:00
+  run_id: sirun_cf378f3f5ce544cc8c37e18b3f1e0e98

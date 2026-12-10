@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  },
+  "name": "aeydam-universe-ch01-ep01-v3",
+  "private": true,
+  "scripts": {
+    "prepare:assets": "node tools/prepare-public.mjs",
+    "studio": "npm run prepare:assets && remotion studio src/index.ts",
+    "test": "node tools/test-ab.mjs && node tools/test-cd.mjs && python tools/test-audio.py",
+    "typecheck": "tsc --noEmit",
+    "build:audio": "python tools/build-audio.py",
+    "render:p03-preview": "npm run prepare:assets && remotion render src/index.ts AEY-WI-EP01-P03 out/P03-preview.mp4 --frames=580-674 --codec=h264 --crf=18 --concurrency=2 --timeout=180000",
+    "render:p03": "npm run prepare:assets && remotion render src/index.ts AEY-WI-EP01-P03 out/AEYDAM-WHATIF-EP01.mp4 --codec=h264 --crf=18 --concurrency=2 --timeout=180000",
+    "qc:p03": "python tools/qc-final.py out/AEYDAM-WHATIF-EP01.mp4"
+  },
+  "version": "3.3.0"
+}

@@ -1,0 +1,501 @@
+{
+  "version": "1.0",
+  "world": "Arunika",
+  "coordinates": {
+    "units": "metres",
+    "axes": "+Y up; +Z faces market frontage",
+    "translationToResidentialWorld": [
+      48,
+      0,
+      10
+    ],
+    "note": "Logical connector only; Batch05 and Batch06 render independently. No seamless geographic traversal yet."
+  },
+  "locations": {
+    "LOC-004": "Jalan utama Kota Arunika",
+    "LOC-005": "Persimpangan",
+    "LOC-006": "Arunika Mart"
+  },
+  "anchors": {
+    "junction": [
+      0,
+      0,
+      0
+    ],
+    "residentialConnector": [
+      -48,
+      0,
+      0
+    ],
+    "supermarket": [
+      -15,
+      0,
+      -13
+    ],
+    "marketEntrance": [
+      -15,
+      0,
+      -8
+    ],
+    "busStop": [
+      13,
+      0,
+      4.85
+    ],
+    "researchConnector": [
+      0,
+      0,
+      -46
+    ],
+    "park": [
+      15,
+      0,
+      14
+    ]
+  },
+  "blocks": [
+    {
+      "id": "market",
+      "x": -15,
+      "z": -13,
+      "w": 13,
+      "d": 10,
+      "h": 4.4,
+      "c": "#e5d6b6",
+      "name": "ARUNIKA MART",
+      "trim": "#4c8075"
+    },
+    {
+      "id": "bakery",
+      "x": -26,
+      "z": -12,
+      "w": 6.4,
+      "d": 8,
+      "h": 4.7,
+      "c": "#e4b8a1",
+      "name": "ROTI PAGI",
+      "trim": "#b56c50"
+    },
+    {
+      "id": "shop",
+      "x": -35,
+      "z": -12,
+      "w": 8,
+      "d": 8,
+      "h": 5.5,
+      "c": "#d6d7bd",
+      "name": "TOKO SERBA ADA",
+      "trim": "#7c8c65"
+    },
+    {
+      "id": "pharmacy",
+      "x": 15,
+      "z": -12,
+      "w": 11,
+      "d": 8,
+      "h": 5.6,
+      "c": "#d6e3d5",
+      "name": "APOTEK",
+      "trim": "#588878"
+    },
+    {
+      "id": "cafe",
+      "x": 27,
+      "z": -12,
+      "w": 9,
+      "d": 8,
+      "h": 5,
+      "c": "#e1c4a6",
+      "name": "KOPI ARUNIKA",
+      "trim": "#ad7656"
+    },
+    {
+      "id": "office-a",
+      "x": -15,
+      "z": -26,
+      "w": 12,
+      "d": 10,
+      "h": 12,
+      "c": "#aabfc5",
+      "trim": "#68878c"
+    },
+    {
+      "id": "office-b",
+      "x": 16,
+      "z": -27,
+      "w": 13,
+      "d": 10,
+      "h": 16,
+      "c": "#c4c5b7",
+      "trim": "#7e9189"
+    },
+    {
+      "id": "office-c",
+      "x": 32,
+      "z": -26,
+      "w": 11,
+      "d": 9,
+      "h": 9.5,
+      "c": "#d0b8a4",
+      "trim": "#8b8f89"
+    },
+    {
+      "id": "office-d",
+      "x": -33,
+      "z": -27,
+      "w": 10,
+      "d": 10,
+      "h": 10.5,
+      "c": "#b6c6b9",
+      "trim": "#77948c"
+    },
+    {
+      "id": "south-a",
+      "x": -19,
+      "z": 15,
+      "w": 13,
+      "d": 10,
+      "h": 6.5,
+      "c": "#e2c6a5",
+      "trim": "#99745a"
+    },
+    {
+      "id": "south-b",
+      "x": -33,
+      "z": 15,
+      "w": 9,
+      "d": 9,
+      "h": 5.5,
+      "c": "#b9cbbd",
+      "trim": "#6e8c83"
+    },
+    {
+      "id": "far-a",
+      "x": -21,
+      "z": -43,
+      "w": 13,
+      "d": 8,
+      "h": 18,
+      "c": "#aebfc5",
+      "trim": "#829a9e"
+    },
+    {
+      "id": "far-b",
+      "x": 21,
+      "z": -43,
+      "w": 12,
+      "d": 8,
+      "h": 13,
+      "c": "#c2caca",
+      "trim": "#829697"
+    },
+    {
+      "id": "far-c",
+      "x": -38,
+      "z": -45,
+      "w": 10,
+      "d": 8,
+      "h": 14,
+      "c": "#b4c5c3",
+      "trim": "#829697"
+    },
+    {
+      "id": "far-d",
+      "x": 38,
+      "z": -45,
+      "w": 10,
+      "d": 8,
+      "h": 17,
+      "c": "#bac3b7",
+      "trim": "#829697"
+    },
+    {
+      "id": "far-e",
+      "x": -13,
+      "z": -60,
+      "w": 12,
+      "d": 10,
+      "h": 11,
+      "c": "#bfc9c1",
+      "trim": "#94a7a0"
+    },
+    {
+      "id": "far-f",
+      "x": 14,
+      "z": -60,
+      "w": 12,
+      "d": 10,
+      "h": 19,
+      "c": "#bbc8ca",
+      "trim": "#92a3a3"
+    }
+  ],
+  "parked": [
+    [
+      -10,
+      2.3,
+      "#9ba6a6",
+      "x",
+      1
+    ],
+    [
+      20,
+      -2.25,
+      "#c49b79",
+      "x",
+      -1
+    ],
+    [
+      -5.5,
+      -17,
+      "#8aa2a5",
+      "z",
+      1
+    ]
+  ],
+  "pedestrianRoutes": [
+    {
+      "name": "Dimas",
+      "x": -19.5,
+      "z": -5.8,
+      "dx": 1,
+      "speed": 0.0062,
+      "phase": 0
+    },
+    {
+      "name": "Maya",
+      "x": -12,
+      "z": -5.8,
+      "dx": 1,
+      "speed": 0.0062,
+      "phase": 35
+    },
+    {
+      "name": "Lina",
+      "x": -16.8,
+      "z": -6,
+      "dx": 1,
+      "speed": 0.0062,
+      "phase": 12
+    },
+    {
+      "name": "Fikri",
+      "x": -17.3,
+      "z": 5.65,
+      "dx": 1,
+      "speed": 0.0062,
+      "phase": 20
+    },
+    {
+      "name": "Fikri",
+      "x": 12,
+      "z": 5.75,
+      "dx": 1,
+      "speed": 0.0062,
+      "phase": 70
+    },
+    {
+      "name": "Lina",
+      "x": 22,
+      "z": -5.8,
+      "dx": 1,
+      "speed": 0.0062,
+      "phase": 15
+    },
+    {
+      "name": "Dimas",
+      "x": 26,
+      "z": 6.25,
+      "dx": 1,
+      "speed": 0.0062,
+      "phase": 50
+    }
+  ],
+  "shots": [
+    {
+      "id": "skyline",
+      "label": "KOTA ARUNIKA",
+      "loc": "LOC-004",
+      "start": 0,
+      "end": 90,
+      "a": [
+        18,
+        34,
+        48
+      ],
+      "b": [
+        13,
+        25,
+        39
+      ],
+      "ta": [
+        -3,
+        3,
+        -8
+      ],
+      "tb": [
+        -3,
+        2.6,
+        -8
+      ],
+      "mode": "empty"
+    },
+    {
+      "id": "junction",
+      "label": "PERSIMPANGAN",
+      "loc": "LOC-005",
+      "start": 90,
+      "end": 180,
+      "a": [
+        3.1,
+        3.5,
+        12.5
+      ],
+      "b": [
+        1.7,
+        2.7,
+        10
+      ],
+      "ta": [
+        -4,
+        1.5,
+        -1
+      ],
+      "tb": [
+        -4.5,
+        1.5,
+        -1
+      ],
+      "mode": "empty"
+    },
+    {
+      "id": "market",
+      "label": "ARUNIKA MART",
+      "loc": "LOC-006",
+      "start": 180,
+      "end": 270,
+      "a": [
+        -15,
+        3.5,
+        8.4
+      ],
+      "b": [
+        -15,
+        3.2,
+        6.5
+      ],
+      "ta": [
+        -15,
+        2,
+        -8
+      ],
+      "tb": [
+        -15,
+        2,
+        -8
+      ],
+      "mode": "empty"
+    },
+    {
+      "id": "interior",
+      "label": "SUPERMARKET / INTERIOR",
+      "loc": "LOC-006",
+      "start": 270,
+      "end": 360,
+      "a": [
+        -15,
+        3.1,
+        -5.3
+      ],
+      "b": [
+        -15,
+        2.7,
+        -6.6
+      ],
+      "ta": [
+        -15,
+        1.45,
+        -15
+      ],
+      "tb": [
+        -15,
+        1.45,
+        -15
+      ],
+      "mode": "empty"
+    },
+    {
+      "id": "contrast-empty",
+      "label": "ARUNIKA / KOSONG",
+      "loc": "LOC-004",
+      "start": 360,
+      "end": 450,
+      "a": [
+        -15,
+        5.4,
+        9.4
+      ],
+      "b": [
+        -15,
+        5.4,
+        9.4
+      ],
+      "ta": [
+        -15,
+        1.8,
+        -8
+      ],
+      "tb": [
+        -15,
+        1.8,
+        -8
+      ],
+      "mode": "empty"
+    },
+    {
+      "id": "contrast-alive",
+      "label": "ARUNIKA / HIDUP",
+      "loc": "LOC-004",
+      "start": 450,
+      "end": 540,
+      "a": [
+        -15,
+        5.4,
+        9.4
+      ],
+      "b": [
+        -15,
+        5.4,
+        9.4
+      ],
+      "ta": [
+        -15,
+        1.8,
+        -8
+      ],
+      "tb": [
+        -15,
+        1.8,
+        -8
+      ],
+      "mode": "alive"
+    }
+  ],
+  "states": [
+    "empty",
+    "alive"
+  ],
+  "lighting": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+  ],
+  "limitations": [
+    "No traffic simulation",
+    "No live mirror reflection",
+    "Market cutaway omits front wall and roof",
+    "City overview is one modular district, not an entire city",
+    "Billboard characters, CPU SVG painter sorting"
+  ]
+}

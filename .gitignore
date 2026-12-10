@@ -7,3 +7,14 @@ out/
 .env.*
 __pycache__/
 .DS_Store
+*.png
+!examples/**/contact-sheet.png
+frames/
+stills*/
+qc/
+previews/
+.env*
+*.key
+*.pem
+credentials*
+*secret*

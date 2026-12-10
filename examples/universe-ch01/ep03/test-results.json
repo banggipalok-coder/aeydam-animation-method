@@ -1,0 +1,11 @@
+{
+  "frames": 2100,
+  "actorFrames": 1389,
+  "shots": 16,
+  "dialogue": 8,
+  "deterministic": true,
+  "depthOrder": true,
+  "meshFiles": 2,
+  "remotionActual": "NOT_RUN",
+  "publish": "HOLD"
+}

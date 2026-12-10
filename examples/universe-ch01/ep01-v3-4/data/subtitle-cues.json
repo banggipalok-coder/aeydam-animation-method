@@ -1,0 +1,674 @@
+{
+  "schema": "aeydam-subtitle-cues-v1",
+  "fps": 30,
+  "cues": [
+    {
+      "id": "nar-01",
+      "speaker": "Narator",
+      "start_seconds": 0.7,
+      "end_seconds": 4.37,
+      "start_frame": 21,
+      "end_frame": 131,
+      "text": "Pagi itu, kota masih hidup. Tapi tidak ada seorang pun di jalan.",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Pagi",
+          "start_seconds": 0.7,
+          "end_seconds": 0.964505,
+          "start_frame": 21,
+          "end_frame": 29,
+          "weight": 4
+        },
+        {
+          "index": 1,
+          "word": "itu,",
+          "start_seconds": 0.964505,
+          "end_seconds": 1.235622,
+          "start_frame": 29,
+          "end_frame": 37,
+          "weight": 4.1
+        },
+        {
+          "index": 2,
+          "word": "kota",
+          "start_seconds": 1.235622,
+          "end_seconds": 1.500126,
+          "start_frame": 37,
+          "end_frame": 45,
+          "weight": 4
+        },
+        {
+          "index": 3,
+          "word": "masih",
+          "start_seconds": 1.500126,
+          "end_seconds": 1.830757,
+          "start_frame": 45,
+          "end_frame": 55,
+          "weight": 5
+        },
+        {
+          "index": 4,
+          "word": "hidup.",
+          "start_seconds": 1.830757,
+          "end_seconds": 2.306865,
+          "start_frame": 55,
+          "end_frame": 69,
+          "weight": 7.2
+        },
+        {
+          "index": 5,
+          "word": "Tapi",
+          "start_seconds": 2.306865,
+          "end_seconds": 2.571369,
+          "start_frame": 69,
+          "end_frame": 77,
+          "weight": 4
+        },
+        {
+          "index": 6,
+          "word": "tidak",
+          "start_seconds": 2.571369,
+          "end_seconds": 2.902,
+          "start_frame": 77,
+          "end_frame": 87,
+          "weight": 5
+        },
+        {
+          "index": 7,
+          "word": "ada",
+          "start_seconds": 2.902,
+          "end_seconds": 3.100378,
+          "start_frame": 87,
+          "end_frame": 93,
+          "weight": 3
+        },
+        {
+          "index": 8,
+          "word": "seorang",
+          "start_seconds": 3.100378,
+          "end_seconds": 3.563261,
+          "start_frame": 93,
+          "end_frame": 107,
+          "weight": 7
+        },
+        {
+          "index": 9,
+          "word": "pun",
+          "start_seconds": 3.563261,
+          "end_seconds": 3.76164,
+          "start_frame": 107,
+          "end_frame": 113,
+          "weight": 3
+        },
+        {
+          "index": 10,
+          "word": "di",
+          "start_seconds": 3.76164,
+          "end_seconds": 3.893892,
+          "start_frame": 113,
+          "end_frame": 117,
+          "weight": 2
+        },
+        {
+          "index": 11,
+          "word": "jalan.",
+          "start_seconds": 3.893892,
+          "end_seconds": 4.37,
+          "start_frame": 117,
+          "end_frame": 131,
+          "weight": 7.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-01",
+      "speaker": "Adam",
+      "start_seconds": 5.4,
+      "end_seconds": 9.905,
+      "start_frame": 162,
+      "end_frame": 297,
+      "text": "Biasanya jam segini berisik banget. Kok sekarang... nggak ada siapa-siapa?",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Biasanya",
+          "start_seconds": 5.4,
+          "end_seconds": 5.94939,
+          "start_frame": 162,
+          "end_frame": 178,
+          "weight": 8
+        },
+        {
+          "index": 1,
+          "word": "jam",
+          "start_seconds": 5.94939,
+          "end_seconds": 6.155412,
+          "start_frame": 178,
+          "end_frame": 185,
+          "weight": 3
+        },
+        {
+          "index": 2,
+          "word": "segini",
+          "start_seconds": 6.155412,
+          "end_seconds": 6.567454,
+          "start_frame": 185,
+          "end_frame": 197,
+          "weight": 6
+        },
+        {
+          "index": 3,
+          "word": "berisik",
+          "start_seconds": 6.567454,
+          "end_seconds": 7.048171,
+          "start_frame": 197,
+          "end_frame": 211,
+          "weight": 7
+        },
+        {
+          "index": 4,
+          "word": "banget.",
+          "start_seconds": 7.048171,
+          "end_seconds": 7.611296,
+          "start_frame": 211,
+          "end_frame": 228,
+          "weight": 8.2
+        },
+        {
+          "index": 5,
+          "word": "Kok",
+          "start_seconds": 7.611296,
+          "end_seconds": 7.817317,
+          "start_frame": 228,
+          "end_frame": 235,
+          "weight": 3
+        },
+        {
+          "index": 6,
+          "word": "sekarang...",
+          "start_seconds": 7.817317,
+          "end_seconds": 8.51779,
+          "start_frame": 235,
+          "end_frame": 256,
+          "weight": 10.2
+        },
+        {
+          "index": 7,
+          "word": "nggak",
+          "start_seconds": 8.51779,
+          "end_seconds": 8.861159,
+          "start_frame": 256,
+          "end_frame": 266,
+          "weight": 5
+        },
+        {
+          "index": 8,
+          "word": "ada",
+          "start_seconds": 8.861159,
+          "end_seconds": 9.06718,
+          "start_frame": 266,
+          "end_frame": 272,
+          "weight": 3
+        },
+        {
+          "index": 9,
+          "word": "siapa-siapa?",
+          "start_seconds": 9.06718,
+          "end_seconds": 9.905,
+          "start_frame": 272,
+          "end_frame": 297,
+          "weight": 12.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-02",
+      "speaker": "Adam",
+      "start_seconds": 20,
+      "end_seconds": 21.533,
+      "start_frame": 600,
+      "end_frame": 646,
+      "text": "Ma? Ada orang?",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Ma?",
+          "start_seconds": 20,
+          "end_seconds": 20.447125,
+          "start_frame": 600,
+          "end_frame": 613,
+          "weight": 4.2
+        },
+        {
+          "index": 1,
+          "word": "Ada",
+          "start_seconds": 20.447125,
+          "end_seconds": 20.7665,
+          "start_frame": 613,
+          "end_frame": 623,
+          "weight": 3
+        },
+        {
+          "index": 2,
+          "word": "orang?",
+          "start_seconds": 20.7665,
+          "end_seconds": 21.533,
+          "start_frame": 623,
+          "end_frame": 646,
+          "weight": 7.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-03",
+      "speaker": "Adam",
+      "start_seconds": 27,
+      "end_seconds": 29.554,
+      "start_frame": 810,
+      "end_frame": 887,
+      "text": "Makanannya masih hangat. Tapi rumahnya kosong.",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Makanannya",
+          "start_seconds": 27,
+          "end_seconds": 27.588479,
+          "start_frame": 810,
+          "end_frame": 828,
+          "weight": 10
+        },
+        {
+          "index": 1,
+          "word": "masih",
+          "start_seconds": 27.588479,
+          "end_seconds": 27.882719,
+          "start_frame": 828,
+          "end_frame": 836,
+          "weight": 5
+        },
+        {
+          "index": 2,
+          "word": "hangat.",
+          "start_seconds": 27.882719,
+          "end_seconds": 28.365272,
+          "start_frame": 836,
+          "end_frame": 851,
+          "weight": 8.2
+        },
+        {
+          "index": 3,
+          "word": "Tapi",
+          "start_seconds": 28.365272,
+          "end_seconds": 28.600664,
+          "start_frame": 851,
+          "end_frame": 858,
+          "weight": 4
+        },
+        {
+          "index": 4,
+          "word": "rumahnya",
+          "start_seconds": 28.600664,
+          "end_seconds": 29.071447,
+          "start_frame": 858,
+          "end_frame": 872,
+          "weight": 8
+        },
+        {
+          "index": 5,
+          "word": "kosong.",
+          "start_seconds": 29.071447,
+          "end_seconds": 29.554,
+          "start_frame": 872,
+          "end_frame": 887,
+          "weight": 8.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-04",
+      "speaker": "Adam",
+      "start_seconds": 31.5,
+      "end_seconds": 35.447,
+      "start_frame": 945,
+      "end_frame": 1063,
+      "text": "Listrik nyala. TV nyala. Tapi orang-orangnya ke mana?",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Listrik",
+          "start_seconds": 31.5,
+          "end_seconds": 32.068498,
+          "start_frame": 945,
+          "end_frame": 962,
+          "weight": 7
+        },
+        {
+          "index": 1,
+          "word": "nyala.",
+          "start_seconds": 32.068498,
+          "end_seconds": 32.653239,
+          "start_frame": 962,
+          "end_frame": 980,
+          "weight": 7.2
+        },
+        {
+          "index": 2,
+          "word": "TV",
+          "start_seconds": 32.653239,
+          "end_seconds": 32.815667,
+          "start_frame": 980,
+          "end_frame": 984,
+          "weight": 2
+        },
+        {
+          "index": 3,
+          "word": "nyala.",
+          "start_seconds": 32.815667,
+          "end_seconds": 33.400407,
+          "start_frame": 984,
+          "end_frame": 1002,
+          "weight": 7.2
+        },
+        {
+          "index": 4,
+          "word": "Tapi",
+          "start_seconds": 33.400407,
+          "end_seconds": 33.725263,
+          "start_frame": 1002,
+          "end_frame": 1012,
+          "weight": 4
+        },
+        {
+          "index": 5,
+          "word": "orang-orangnya",
+          "start_seconds": 33.725263,
+          "end_seconds": 34.781045,
+          "start_frame": 1012,
+          "end_frame": 1043,
+          "weight": 13
+        },
+        {
+          "index": 6,
+          "word": "ke",
+          "start_seconds": 34.781045,
+          "end_seconds": 34.943473,
+          "start_frame": 1043,
+          "end_frame": 1048,
+          "weight": 2
+        },
+        {
+          "index": 7,
+          "word": "mana?",
+          "start_seconds": 34.943473,
+          "end_seconds": 35.447,
+          "start_frame": 1048,
+          "end_frame": 1063,
+          "weight": 6.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-call",
+      "speaker": "Adam",
+      "start_seconds": 39.5,
+      "end_seconds": 42.01,
+      "start_frame": 1185,
+      "end_frame": 1260,
+      "text": "Raka? Rumah? Kok nggak ada yang angkat?",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Raka?",
+          "start_seconds": 39.5,
+          "end_seconds": 39.925191,
+          "start_frame": 1185,
+          "end_frame": 1198,
+          "weight": 6.2
+        },
+        {
+          "index": 1,
+          "word": "Rumah?",
+          "start_seconds": 39.925191,
+          "end_seconds": 40.418962,
+          "start_frame": 1198,
+          "end_frame": 1213,
+          "weight": 7.2
+        },
+        {
+          "index": 2,
+          "word": "Kok",
+          "start_seconds": 40.418962,
+          "end_seconds": 40.624699,
+          "start_frame": 1213,
+          "end_frame": 1219,
+          "weight": 3
+        },
+        {
+          "index": 3,
+          "word": "nggak",
+          "start_seconds": 40.624699,
+          "end_seconds": 40.967596,
+          "start_frame": 1219,
+          "end_frame": 1229,
+          "weight": 5
+        },
+        {
+          "index": 4,
+          "word": "ada",
+          "start_seconds": 40.967596,
+          "end_seconds": 41.173333,
+          "start_frame": 1229,
+          "end_frame": 1235,
+          "weight": 3
+        },
+        {
+          "index": 5,
+          "word": "yang",
+          "start_seconds": 41.173333,
+          "end_seconds": 41.44765,
+          "start_frame": 1235,
+          "end_frame": 1243,
+          "weight": 4
+        },
+        {
+          "index": 6,
+          "word": "angkat?",
+          "start_seconds": 41.44765,
+          "end_seconds": 42.01,
+          "start_frame": 1243,
+          "end_frame": 1260,
+          "weight": 8.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-05",
+      "speaker": "Adam",
+      "start_seconds": 47.5,
+      "end_seconds": 48.847,
+      "start_frame": 1425,
+      "end_frame": 1465,
+      "text": "Halo? Ada orang?",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Halo?",
+          "start_seconds": 47.5,
+          "end_seconds": 48.009232,
+          "start_frame": 1425,
+          "end_frame": 1440,
+          "weight": 6.2
+        },
+        {
+          "index": 1,
+          "word": "Ada",
+          "start_seconds": 48.009232,
+          "end_seconds": 48.255634,
+          "start_frame": 1440,
+          "end_frame": 1448,
+          "weight": 3
+        },
+        {
+          "index": 2,
+          "word": "orang?",
+          "start_seconds": 48.255634,
+          "end_seconds": 48.847,
+          "start_frame": 1448,
+          "end_frame": 1465,
+          "weight": 7.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-street",
+      "speaker": "Adam",
+      "start_seconds": 54,
+      "end_seconds": 56.65,
+      "start_frame": 1620,
+      "end_frame": 1700,
+      "text": "Tetangga juga nggak ada. Ini nggak masuk akal.",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Tetangga",
+          "start_seconds": 54,
+          "end_seconds": 54.512077,
+          "start_frame": 1620,
+          "end_frame": 1635,
+          "weight": 8
+        },
+        {
+          "index": 1,
+          "word": "juga",
+          "start_seconds": 54.512077,
+          "end_seconds": 54.768116,
+          "start_frame": 1635,
+          "end_frame": 1643,
+          "weight": 4
+        },
+        {
+          "index": 2,
+          "word": "nggak",
+          "start_seconds": 54.768116,
+          "end_seconds": 55.088164,
+          "start_frame": 1643,
+          "end_frame": 1653,
+          "weight": 5
+        },
+        {
+          "index": 3,
+          "word": "ada.",
+          "start_seconds": 55.088164,
+          "end_seconds": 55.421014,
+          "start_frame": 1653,
+          "end_frame": 1663,
+          "weight": 5.2
+        },
+        {
+          "index": 4,
+          "word": "Ini",
+          "start_seconds": 55.421014,
+          "end_seconds": 55.613043,
+          "start_frame": 1663,
+          "end_frame": 1668,
+          "weight": 3
+        },
+        {
+          "index": 5,
+          "word": "nggak",
+          "start_seconds": 55.613043,
+          "end_seconds": 55.933092,
+          "start_frame": 1668,
+          "end_frame": 1678,
+          "weight": 5
+        },
+        {
+          "index": 6,
+          "word": "masuk",
+          "start_seconds": 55.933092,
+          "end_seconds": 56.25314,
+          "start_frame": 1678,
+          "end_frame": 1688,
+          "weight": 5
+        },
+        {
+          "index": 7,
+          "word": "akal.",
+          "start_seconds": 56.25314,
+          "end_seconds": 56.65,
+          "start_frame": 1688,
+          "end_frame": 1700,
+          "weight": 6.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-06",
+      "speaker": "Adam",
+      "start_seconds": 63.5,
+      "end_seconds": 64.893,
+      "start_frame": 1905,
+      "end_frame": 1947,
+      "text": "Permisi... Pak?",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Permisi...",
+          "start_seconds": 63.5,
+          "end_seconds": 64.389972,
+          "start_frame": 1905,
+          "end_frame": 1932,
+          "weight": 9.2
+        },
+        {
+          "index": 1,
+          "word": "Pak?",
+          "start_seconds": 64.389972,
+          "end_seconds": 64.893,
+          "start_frame": 1932,
+          "end_frame": 1947,
+          "weight": 5.2
+        }
+      ]
+    },
+    {
+      "id": "ep01-07",
+      "speaker": "Adam",
+      "start_seconds": 70,
+      "end_seconds": 71.3,
+      "start_frame": 2100,
+      "end_frame": 2139,
+      "text": "Mobilnya masih nyala...",
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Mobilnya",
+          "start_seconds": 70,
+          "end_seconds": 70.514851,
+          "start_frame": 2100,
+          "end_frame": 2115,
+          "weight": 8
+        },
+        {
+          "index": 1,
+          "word": "masih",
+          "start_seconds": 70.514851,
+          "end_seconds": 70.836634,
+          "start_frame": 2115,
+          "end_frame": 2125,
+          "weight": 5
+        },
+        {
+          "index": 2,
+          "word": "nyala...",
+          "start_seconds": 70.836634,
+          "end_seconds": 71.3,
+          "start_frame": 2125,
+          "end_frame": 2139,
+          "weight": 7.2
+        }
+      ]
+    }
+  ]
+}
